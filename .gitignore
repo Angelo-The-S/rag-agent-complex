@@ -1,0 +1,15 @@
+.venv
+.env
+.env.*
+!.env.example
+*.pyc
+__pycache__/
+dist/
+build/
+*.egg-info
+.pytest_cache/
+.coverage
+htmlcov/
+.idea/
+.vscode/
+installed

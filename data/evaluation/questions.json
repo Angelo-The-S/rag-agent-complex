@@ -1,0 +1,46 @@
+{
+  "questions": [
+    {
+      "question": "Quel est le délai pour soumettre une demande de remboursement de frais professionnels ?",
+      "expected_answer": "30 jours",
+      "expected_source": "procedures.md",
+      "domain": "financier",
+      "difficulty": "facile"
+    },
+    {
+      "question": "Quel est le nombre de jours de congé payé par an selon le contrat ?",
+      "expected_answer": "25 jours",
+      "expected_source": "contrats.md",
+      "domain": "rh",
+      "difficulty": "facile"
+    },
+    {
+      "question": "Quelle est la durée de la période d'essai dans le contrat de travail ?",
+      "expected_answer": "3 mois",
+      "expected_source": "contrats.md",
+      "domain": "rh",
+      "difficulty": "facile"
+    },
+    {
+      "question": "À quelle adresse email envoyer la demande de remboursement ?",
+      "expected_answer": "remboursement@entreprise.fr",
+      "expected_source": "procedures.md",
+      "domain": "financier",
+      "difficulty": "moyen"
+    },
+    {
+      "question": "Quel est le statut de la commande CMD-001 ?",
+      "expected_answer": "en_cours",
+      "expected_source": "outil_commande",
+      "domain": "logistique",
+      "difficulty": "moyen"
+    },
+    {
+      "question": "Quel est le montant maximal de remboursement des frais par mois ?",
+      "expected_answer": "500€",
+      "expected_source": "procedures.md",
+      "domain": "financier",
+      "difficulty": "facile"
+    }
+  ]
+}
